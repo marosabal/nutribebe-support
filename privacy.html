@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nutribebé — Privacy Policy / Política de Privacidad</title>
+  <style>
+    :root {
+      --bg: #fff8fb;
+      --card: #ffffff;
+      --text: #1f1b24;
+      --muted: #5d5668;
+      --accent: #d95d84;
+      --accent-soft: #fde8ef;
+      --border: #eee2e8;
+      --shadow: 0 10px 30px rgba(31, 27, 36, 0.06);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #14121a;
+        --card: #1e1b26;
+        --text: #f5f2f8;
+        --muted: #b5aec2;
+        --accent: #f288a8;
+        --accent-soft: rgba(242, 136, 168, 0.16);
+        --border: #2e2938;
+        --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 20px;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 22px;
+      letter-spacing: -0.02em;
+    }
+    .brand p {
+      margin: 2px 0 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .lang-toggle button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 13px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-toggle button.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 26px;
+      box-shadow: var(--shadow);
+    }
+    .summary-pill {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 13px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 18px;
+      letter-spacing: -0.01em;
+    }
+    h2:first-of-type { margin-top: 8px; }
+    p { margin: 0 0 12px; color: var(--text); }
+    ul {
+      margin: 0 0 14px;
+      padding-left: 20px;
+    }
+    li { margin-bottom: 8px; }
+    .muted { color: var(--muted); font-size: 14px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    [data-lang] { display: none; }
+    [data-lang].visible { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="brand-badge" aria-hidden="true">N</div>
+        <div>
+          <h1>Nutribebé</h1>
+          <p>Privacy Policy · Política de Privacidad</p>
+        </div>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button id="btn-en" type="button" onclick="setLang('en')">English</button>
+        <button id="btn-es" type="button" onclick="setLang('es')">Español</button>
+      </div>
+    </header>
+
+    <!-- ENGLISH -->
+    <main class="card" data-lang="en">
+      <div class="summary-pill">Zero Telemetry · On-Device &amp; Your iCloud Only</div>
+      <p class="muted"><strong>Last updated:</strong> December 30, 2026</p>
+
+      <h2>1. Our Privacy Commitment</h2>
+      <p>
+        Nutribebé is designed to help parents and caregivers track baby feedings, pumped milk inventory,
+        diaper changes, and growth measurements with complete privacy. We do not operate our own servers,
+        we do not collect analytics or crash telemetry, we do not show ads, and we never sell or share
+        your personal data with third parties.
+      </p>
+
+      <h2>2. Data You Enter in the App</h2>
+      <p>
+        All information you choose to record in Nutribebé—such as baby profile details (name, birthdate,
+        optional profile photo), feeding logs, pumped milk storage entries, diaper logs, growth measurements
+        (weight, length/height, head circumference), notes, and app preferences—is stored locally on your
+        device using Apple’s SwiftData framework and standard iOS storage.
+      </p>
+
+      <h2>3. iCloud Sync &amp; Family Sharing</h2>
+      <ul>
+        <li>
+          <strong>Private iCloud Sync:</strong> If iCloud is enabled on your Apple Account, Nutribebé uses
+          Apple’s CloudKit private database to sync your data across your own devices. This data is stored
+          in your personal iCloud account and is governed by
+          <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple’s Privacy Policy</a>.
+        </li>
+        <li>
+          <strong>Optional Caregiver Sharing:</strong> If you explicitly choose to share a baby profile
+          with another caregiver, Apple CloudKit’s shared database is used to sync that profile’s entries
+          only with the people you invite. You can stop sharing at any time in Settings.
+        </li>
+        <li>
+          <strong>No Developer Access:</strong> We cannot view, read, or recover your private or shared
+          iCloud data.
+        </li>
+      </ul>
+
+      <h2>4. Widgets, Live Activities &amp; App Clip</h2>
+      <p>
+        To display your latest feeding timer on Home Screen widgets, Lock Screen Live Activities, and
+        the Nutribebé App Clip, minimal feeding summary data (such as last feed timestamp, feed type,
+        active theme, and pending App Clip logs) is shared locally on your device through an Apple App Group
+        container. This data never leaves your device.
+      </p>
+
+      <h2>5. Optional Device Permissions</h2>
+      <ul>
+        <li><strong>Notifications:</strong> Used solely to deliver local feeding reminders you configure on your device.</li>
+        <li><strong>Photos / Camera:</strong> Used only if you choose to add a profile photo for your baby.</li>
+      </ul>
+
+      <h2>6. In-App Purchases</h2>
+      <p>
+        Optional Pro unlocks are processed entirely by Apple through StoreKit. We do not receive or store
+        your payment details, Apple ID, or billing information.
+      </p>
+
+      <h2>7. Data Export, Backup &amp; Deletion</h2>
+      <p>
+        You remain in full control of your data. At any time in Nutribebé’s Settings, you can export your
+        data as a JSON file, import a previous backup, delete individual entries or baby profiles, or remove
+        all local data by uninstalling the app (and managing iCloud storage in iOS Settings).
+      </p>
+
+      <h2>8. Children’s Privacy</h2>
+      <p>
+        Nutribebé is intended for use by parents and adult caregivers to log care information for their
+        children. We do not knowingly collect any personal data from children or any user on external servers.
+      </p>
+
+      <h2>9. Health &amp; Reference Disclaimer</h2>
+      <p>
+        Growth reference percentiles (WHO Child Growth Standards) and milk storage guidance (CDC) displayed
+        in Nutribebé are for informational purposes only and do not constitute medical advice. Always consult
+        a qualified pediatrician for medical guidance.
+      </p>
+
+      <h2>10. Changes &amp; Contact</h2>
+      <p>
+        If we update this Privacy Policy, we will revise the “Last updated” date above. If you have questions
+        about privacy or need support, please visit our <a href="support.html">Support page</a>.
+      </p>
+    </main>
+
+    <!-- SPANISH -->
+    <main class="card" data-lang="es">
+      <div class="summary-pill">Cero telemetría · Solo en tu dispositivo y tu iCloud</div>
+      <p class="muted"><strong>Última actualización:</strong> 30 de diciembre de 2026</p>
+
+      <h2>1. Nuestro compromiso con tu privacidad</h2>
+      <p>
+        Nutribebé está diseñada para ayudar a madres, padres y cuidadores a registrar tomas, banco de leche
+        extraída, cambios de pañal y mediciones de crecimiento con total privacidad. No operamos servidores
+        propios, no recopilamos analíticas ni telemetría, no mostramos anuncios y nunca vendemos ni
+        compartimos tus datos personales con terceros.
+      </p>
+
+      <h2>2. Datos que registras en la app</h2>
+      <p>
+        Toda la información que decides guardar en Nutribebé —como el perfil del bebé (nombre, fecha de
+        nacimiento, foto opcional), registros de tomas, inventario de leche extraída, cambios de pañal,
+        mediciones de crecimiento (peso, talla/estatura, perímetro cefálico), notas y preferencias— se
+        almacena localmente en tu dispositivo mediante SwiftData y el almacenamiento estándar de iOS.
+      </p>
+
+      <h2>3. Sincronización con iCloud y uso compartido</h2>
+      <ul>
+        <li>
+          <strong>Sincronización privada en iCloud:</strong> Si tienes iCloud activado en tu Cuenta de Apple,
+          Nutribebé usa la base de datos privada de Apple CloudKit para sincronizar tus datos entre tus propios
+          dispositivos. Estos datos permanecen en tu cuenta personal de iCloud y se rigen por la
+          <a href="https://www.apple.com/es/legal/privacy/" target="_blank" rel="noopener">Política de Privacidad de Apple</a>.
+        </li>
+        <li>
+          <strong>Uso compartido opcional con cuidadores:</strong> Si decides compartir explícitamente el perfil
+          de un bebé con otro cuidador, se utiliza la base de datos compartida de Apple CloudKit para sincronizar
+          los registros únicamente con las personas que invites. Puedes dejar de compartir en cualquier momento
+          desde Ajustes.
+        </li>
+        <li>
+          <strong>Sin acceso del desarrollador:</strong> No podemos ver, leer ni recuperar tus datos privados
+          ni compartidos de iCloud.
+        </li>
+      </ul>
+
+      <h2>4. Widgets, Actividades en vivo y App Clip</h2>
+      <p>
+        Para mostrar el tiempo desde la última toma en widgets de la pantalla de inicio, Actividades en vivo
+        en la pantalla bloqueada y el App Clip de Nutribebé, la app comparte localmente en tu dispositivo un
+        resumen mínimo (fecha/hora y tipo de la última toma, tema activo y tomas pendientes del App Clip)
+        mediante un contenedor App Group de Apple. Esta información nunca sale de tu dispositivo.
+      </p>
+
+      <h2>5. Permisos opcionales del dispositivo</h2>
+      <ul>
+        <li><strong>Notificaciones:</strong> Se utilizan exclusivamente para enviarte los recordatorios locales de tomas que configures.</li>
+        <li><strong>Fotos / Cámara:</strong> Se utilizan únicamente si decides añadir una foto al perfil de tu bebé.</li>
+      </ul>
+
+      <h2>6. Compras dentro de la app</h2>
+      <p>
+        El desbloqueo opcional Pro se procesa íntegramente a través de Apple StoreKit. No recibimos ni
+        almacenamos tus datos de pago, Apple ID ni información de facturación.
+      </p>
+
+      <h2>7. Exportación, respaldo y eliminación de datos</h2>
+      <p>
+        Tienes control total sobre tus datos. En cualquier momento desde los Ajustes de Nutribebé puedes
+        exportar tus registros en un archivo JSON, importar una copia de seguridad, eliminar registros o
+        perfiles individuales, o borrar todos los datos locales desinstalando la app (y administrando el
+        almacenamiento de iCloud en los Ajustes de iOS).
+      </p>
+
+      <h2>8. Privacidad de menores</h2>
+      <p>
+        Nutribebé está dirigida a padres y cuidadores adultos para llevar el seguimiento del cuidado de sus
+        bebés. No recopilamos de forma consciente datos personales de menores ni de ningún usuario en
+        servidores externos.
+      </p>
+
+      <h2>9. Aviso de salud y referencias</h2>
+      <p>
+        Los percentiles de referencia (Estándares de Crecimiento Infantil de la OMS) y las guías de
+        conservación de leche (CDC) mostrados en Nutribebé tienen fines estrictamente informativos y no
+        sustituyen el consejo médico. Consulta siempre a un pediatra calificado.
+      </p>
+
+      <h2>10. Cambios y contacto</h2>
+      <p>
+        Si actualizamos esta Política de Privacidad, modificaremos la fecha de “Última actualización” arriba.
+        Si tienes preguntas sobre privacidad o necesitas ayuda, visita nuestra
+        <a href="support.html">página de Soporte</a>.
+      </p>
+    </main>
+
+    <footer>
+      <a href="support.html">Support / Soporte</a> · © 2026 Nutribebé
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-lang]').forEach(el => {
+        el.classList.toggle('visible', el.getAttribute('data-lang') === lang);
+      });
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+    }
+    const browserLang = (navigator.language || 'en').toLowerCase();
+    setLang(browserLang.startsWith('es') ? 'es' : 'en');
+  </script>
+</body>
+</html>

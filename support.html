@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nutribebé — Support / Soporte</title>
+  <style>
+    :root {
+      --bg: #fff8fb;
+      --card: #ffffff;
+      --text: #1f1b24;
+      --muted: #5d5668;
+      --accent: #d95d84;
+      --accent-soft: #fde8ef;
+      --border: #eee2e8;
+      --shadow: 0 10px 30px rgba(31, 27, 36, 0.06);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #14121a;
+        --card: #1e1b26;
+        --text: #f5f2f8;
+        --muted: #b5aec2;
+        --accent: #f288a8;
+        --accent-soft: rgba(242, 136, 168, 0.16);
+        --border: #2e2938;
+        --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 20px;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 22px;
+      letter-spacing: -0.02em;
+    }
+    .brand p {
+      margin: 2px 0 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .lang-toggle button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 13px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .lang-toggle button.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 26px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 19px;
+      letter-spacing: -0.01em;
+    }
+    details {
+      border-top: 1px solid var(--border);
+      padding: 14px 0;
+    }
+    details:first-of-type { border-top: none; padding-top: 0; }
+    summary {
+      font-weight: 600;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after {
+      content: "+";
+      color: var(--accent);
+      font-size: 18px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    details[open] summary::after { content: "−"; }
+    details p {
+      margin: 10px 0 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 18px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 14px;
+      text-decoration: none;
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .btn.secondary {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    .muted { color: var(--muted); font-size: 14px; margin: 0 0 10px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    [data-lang] { display: none; }
+    [data-lang].visible { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="brand-badge" aria-hidden="true">N</div>
+        <div>
+          <h1>Nutribebé</h1>
+          <p>Support · Soporte</p>
+        </div>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button id="btn-en" type="button" onclick="setLang('en')">English</button>
+        <button id="btn-es" type="button" onclick="setLang('es')">Español</button>
+      </div>
+    </header>
+
+    <!-- ENGLISH -->
+    <div data-lang="en">
+      <section class="card">
+        <h2>Contact Support</h2>
+        <p class="muted">
+          Have a question, found a bug, or want to suggest a feature for Nutribebé? We’re happy to help.
+          When reaching out, please include your iOS version, app version, and a short description of what happened.
+        </p>
+        <div class="cta-row">
+          <a class="btn" href="mailto:nutribebe.support@icloud.com?subject=Nutribeb%C3%A9%20Support">Email Support</a>
+          <a class="btn secondary" href="privacy.html">Privacy Policy</a>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Frequently Asked Questions</h2>
+
+        <details>
+          <summary>How do I restore my Lifetime Pro purchase?</summary>
+          <p>
+            Open <strong>Settings → Nutribebé Pro</strong> and tap <strong>Restore Purchases</strong>. Make sure
+            you are signed in with the same Apple Account used for the original purchase (or a member of the same
+            Apple Family Sharing group).
+          </p>
+        </details>
+
+        <details>
+          <summary>How does iCloud Sync &amp; Family Sharing work?</summary>
+          <p>
+            Your entries automatically sync across your own devices signed into the same iCloud account. To share a
+            baby profile with a partner or caregiver, open <strong>Settings → Babies</strong>, select the baby profile,
+            and tap <strong>Share Baby</strong> to send an iCloud share link.
+          </p>
+        </details>
+
+        <details>
+          <summary>How can I back up or transfer my data?</summary>
+          <p>
+            Go to <strong>Settings → Data &amp; Backup</strong> to export all profiles, feedings, pumped milk logs,
+            diaper changes, and growth measurements as a JSON file, or import a previous backup file at any time.
+          </p>
+        </details>
+
+        <details>
+          <summary>Why isn’t my widget updating immediately?</summary>
+          <p>
+            iOS schedules widget timeline updates to preserve battery life. Logging a new feed in Nutribebé or the
+            App Clip triggers an immediate refresh, and pulling down to refresh in the app also resyncs the widget.
+          </p>
+        </details>
+
+        <details>
+          <summary>Where do the growth curves and milk storage guidelines come from?</summary>
+          <p>
+            Growth percentile curves are based on the World Health Organization (WHO) Child Growth Standards, and
+            pumped milk storage timelines reference Centers for Disease Control and Prevention (CDC) guidance. These
+            references are informational only and do not replace medical advice from your pediatrician.
+          </p>
+        </details>
+      </section>
+    </div>
+
+    <!-- SPANISH -->
+    <div data-lang="es">
+      <section class="card">
+        <h2>Contactar a soporte</h2>
+        <p class="muted">
+          ¿Tienes alguna duda, encontraste un error o quieres sugerir una mejora para Nutribebé? Con gusto te
+          ayudamos. Al escribirnos, incluye tu versión de iOS, la versión de la app y una breve descripción del problema.
+        </p>
+        <div class="cta-row">
+          <a class="btn" href="mailto:nutribebe.support@icloud.com?subject=Soporte%20Nutribeb%C3%A9">Escribir a soporte</a>
+          <a class="btn secondary" href="privacy.html">Política de Privacidad</a>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Preguntas frecuentes</h2>
+
+        <details>
+          <summary>¿Cómo restauro mi compra Pro de por vida?</summary>
+          <p>
+            Abre <strong>Ajustes → Nutribebé Pro</strong> y toca <strong>Restaurar compras</strong>. Asegúrate de
+            haber iniciado sesión con la misma Cuenta de Apple usada en la compra original (o ser parte del mismo
+            grupo de En familia de Apple).
+          </p>
+        </details>
+
+        <details>
+          <summary>¿Cómo funcionan iCloud y compartir con cuidadores?</summary>
+          <p>
+            Tus registros se sincronizan automáticamente entre tus dispositivos con la misma cuenta de iCloud. Para
+            compartir el perfil de un bebé con tu pareja o un cuidador, ve a <strong>Ajustes → Bebés</strong>,
+            selecciona el perfil y toca <strong>Compartir bebé</strong> para enviar un enlace de iCloud.
+          </p>
+        </details>
+
+        <details>
+          <summary>¿Cómo hago una copia de seguridad o transfiero mis datos?</summary>
+          <p>
+            Ve a <strong>Ajustes → Datos y respaldo</strong> para exportar todos los perfiles, tomas, registros de
+            leche extraída, cambios de pañal y mediciones de crecimiento en un archivo JSON, o para importar una
+            copia de seguridad anterior en cualquier momento.
+          </p>
+        </details>
+
+        <details>
+          <summary>¿Por qué el widget no se actualiza al instante?</summary>
+          <p>
+            iOS administra las actualizaciones de widgets para ahorrar batería. Registrar una toma nueva en Nutribebé
+            o en el App Clip solicita una actualización inmediata; también puedes deslizar hacia abajo en la app para
+            sincronizar el widget.
+          </p>
+        </details>
+
+        <details>
+          <summary>¿De dónde provienen las curvas de crecimiento y las guías de conservación de leche?</summary>
+          <p>
+            Los percentiles de crecimiento se basan en los Estándares de Crecimiento Infantil de la Organización
+            Mundial de la Salud (OMS), y los tiempos de conservación de leche extraída toman como referencia las
+            guías de los CDC. Esta información es solo de carácter informativo y no reemplaza la orientación de tu pediatra.
+          </p>
+        </details>
+      </section>
+    </div>
+
+    <footer>
+      <a href="privacy.html">Privacy Policy / Política de Privacidad</a> · © 2026 Nutribebé
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-lang]').forEach(el => {
+        el.classList.toggle('visible', el.getAttribute('data-lang') === lang);
+      });
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+    }
+    const browserLang = (navigator.language || 'en').toLowerCase();
+    setLang(browserLang.startsWith('es') ? 'es' : 'en');
+  </script>
+</body>
+</html>
